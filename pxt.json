@@ -1,0 +1,12 @@
+{
+    "name": "arcade-easy-menu",
+    "version": "0.1.0",
+    "description": "Easy-to-configure menus for MakeCode Arcade",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "testFiles": []
+}
